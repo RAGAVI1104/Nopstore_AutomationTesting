@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="NopStore Automation Suite">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="NopCommerce Tests">
+        <classes>
+            <class name="tests.AuthenticationTest"/>
+            <class name="tests.ProductSearchTest"/>
+            <class name="tests.CartTest"/>
+            <class name="tests.WishlistTest"/>
+            <class name="tests.FormValidationTest"/>
+        </classes>
+    </test>
+
+</suite>
